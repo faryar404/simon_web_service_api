@@ -6160,7 +6160,7 @@ export namespace Prisma {
     email: string
     phone: string
     password: string
-    user_type: $Enums.UserType
+    user_type?: $Enums.UserType
     created_at?: Date | string
     updated_at?: Date | string
     message?: ConsultationCreateNestedManyWithoutUserInput
@@ -6172,7 +6172,7 @@ export namespace Prisma {
     email: string
     phone: string
     password: string
-    user_type: $Enums.UserType
+    user_type?: $Enums.UserType
     created_at?: Date | string
     updated_at?: Date | string
     message?: ConsultationUncheckedCreateNestedManyWithoutUserInput
@@ -6207,7 +6207,7 @@ export namespace Prisma {
     email: string
     phone: string
     password: string
-    user_type: $Enums.UserType
+    user_type?: $Enums.UserType
     created_at?: Date | string
     updated_at?: Date | string
   }
@@ -7161,7 +7161,7 @@ export namespace Prisma {
     email: string
     phone: string
     password: string
-    user_type: $Enums.UserType
+    user_type?: $Enums.UserType
     created_at?: Date | string
     updated_at?: Date | string
   }
@@ -7172,7 +7172,7 @@ export namespace Prisma {
     email: string
     phone: string
     password: string
-    user_type: $Enums.UserType
+    user_type?: $Enums.UserType
     created_at?: Date | string
     updated_at?: Date | string
   }

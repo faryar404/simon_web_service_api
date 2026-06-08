@@ -31,7 +31,7 @@ export class AuthGuard implements CanActivate{
             const request = context.switchToHttp().getRequest()
             const token = request?.headers?.authorization?.split("Bearer ")[1];
             try {
-                const payload = await jwt.verify(token,'SiMonMembersSecret_ejfndifnbfbdsfv') as JWTPayload;
+                const payload = await jwt.verify(token,process.env.JSON_TOKEN_KEY!) as JWTPayload;
                 
                 const user = await this.prismaService.user.findUnique({
                     where:{id:payload.id}

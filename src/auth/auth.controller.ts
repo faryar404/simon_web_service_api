@@ -12,11 +12,10 @@ export class AuthController {
         return this.authService.login(body)
     }
 
-    @Post('register/:userType')
+    @Post('register')
     register(@Body() body : RegisterDto,
-    @Param('userType',new ParseEnumPipe(UserType)) userType : UserType
 ){
-        return this.authService.register(body,userType)
+        return this.authService.register(body)
     }
 
     @Post('forgot-password')
