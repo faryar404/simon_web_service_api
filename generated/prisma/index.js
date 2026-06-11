@@ -169,7 +169,7 @@ const config = {
       "value": "prisma-client-js"
     },
     "output": {
-      "value": "D:\\SIMON\\company\\simon\\generated\\prisma",
+      "value": "D:\\SIMON\\company websites\\simon\\generated\\prisma",
       "fromEnvVar": null
     },
     "config": {
@@ -183,7 +183,7 @@ const config = {
       }
     ],
     "previewFeatures": [],
-    "sourceFilePath": "D:\\SIMON\\company\\simon\\prisma\\schema.prisma",
+    "sourceFilePath": "D:\\SIMON\\company websites\\simon\\prisma\\schema.prisma",
     "isCustomOutput": true
   },
   "relativeEnvPaths": {
